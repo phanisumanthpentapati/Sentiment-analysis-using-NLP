@@ -102,7 +102,5 @@ python -m streamlit run main.py
 - More advanced NLP techniques
 - Deployment with Streamlit Community Cloud
 
-## Author
 
-Sumanth Pentapati
 
