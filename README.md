@@ -1,12 +1,21 @@
-# Movie Review Sentiment Analysis using NLP
 
-## Project Overview
+# 🎬 Movie Review Sentiment Analysis using NLP
 
-This project is an NLP-based Machine Learning application that classifies movie reviews into Positive and Negative sentiments.
+## 🚀 Project Overview
 
-It uses TF-IDF for text feature extraction and Logistic Regression for sentiment classification.
+Movie Review Sentiment Analysis is an NLP-based Machine Learning application that classifies movie reviews into Positive and Negative sentiments.
 
-## Technologies Used
+It uses TF-IDF (Term Frequency-Inverse Document Frequency) for text feature extraction and Logistic Regression for sentiment classification.
+
+An interactive web application is developed using Streamlit to analyze individual movie reviews and perform batch predictions.
+
+## 🌐 Live Demo
+
+Try the deployed application:
+
+[Click Here to Open Sentiment Analysis App](https://sentiment-analysis-using-nlp-emmcus53d3vwvh3da4gjjn.streamlit.app/)
+
+## 🛠️ Technologies Used
 
 - Python
 - Natural Language Processing (NLP)
@@ -17,8 +26,9 @@ It uses TF-IDF for text feature extraction and Logistic Regression for sentiment
 - Logistic Regression
 - Streamlit
 - Matplotlib
+- Joblib
 
-## Features
+## ✨ Features
 
 1. Single Movie Review Prediction
 2. Batch Sentiment Prediction using CSV Upload
@@ -29,7 +39,7 @@ It uses TF-IDF for text feature extraction and Logistic Regression for sentiment
 7. Classification Report
 8. Downloadable Prediction Results
 
-## Machine Learning Workflow
+## 🔄 Machine Learning Workflow
 
 1. Dataset Collection
 2. Text Cleaning and Preprocessing
@@ -38,20 +48,24 @@ It uses TF-IDF for text feature extraction and Logistic Regression for sentiment
 5. TF-IDF Feature Extraction
 6. Logistic Regression Model Training
 7. Model Evaluation
-8. Streamlit Application Development
+8. Model Serialization
+9. Streamlit Application Development
+10. Deployment using Streamlit Community Cloud
 
-## Model Performance
+## 📊 Model Performance
 
 The initial trained model achieved:
 
-- Accuracy: 85%
-- Precision: 85%
-- Recall: 85%
-- F1-score: 85%
+| Metric | Score |
+|---|---:|
+| Accuracy | 85% |
+| Precision | 85% |
+| Recall | 85% |
+| F1-score | 85% |
 
-These are the previously observed evaluation results; final reported metrics should be verified using the original test split.
+*Note: These are previously observed results. Final metrics should be verified using the original test split.*
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Sentiment-Analysis-NLP/
@@ -75,32 +89,59 @@ Sentiment-Analysis-NLP/
 └── README.md
 ```
 
-## Installation
+## ⚙️ Installation and Setup
 
-Clone the repository:
+### 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/phanisumanthpentapati/Sentiment-analysis-using-NLP.git
 ```
 
-Install dependencies:
+### 2. Navigate to Project Folder
+
+```bash
+cd Sentiment-analysis-using-NLP
+```
+
+### 3. Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate Virtual Environment
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+### 6. Run Application
 
 ```bash
 python -m streamlit run main.py
 ```
 
-## Future Enhancements
+Application runs at:
+
+http://localhost:8501
+
+## 📈 Future Enhancements
 
 - Deep Learning-based sentiment classification
+- Advanced NLP techniques
+- Hyperparameter tuning
 - Real-time review analysis
-- More advanced NLP techniques
-- Deployment with Streamlit Community Cloud
+- Multi-class sentiment classification
+- Improved visualization dashboard
 
 
 
+## 📜 License
+
+This project is developed for educational and portfolio purposes.
